@@ -95,7 +95,7 @@ h1 {
     
    
     background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #6a11cb 100%);
-    -webkit-background-clip: text;
+   
     -webkit-text-fill-color: transparent;
     
     /* Blaga sjena iza teksta da dodatno "iskoči" */
