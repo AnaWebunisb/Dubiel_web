@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Ana Dubiel">
+    <title>Moja Osobna Web Stranica</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- prilagođeni CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Zadatak 1e) Bootstrap Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Moja Stranica</a>
+            <div class="navbar-nav">
+                <a class="nav-link active" href="#">Početna</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Glavni sadržaj -->
+    <div class="container my-5">
+        
+        <!-- ZADATAK 1: Osobna Web Stranica -->
+        <section class="mb-5">
+            <h1 class="text-center mb-4">Moja Osobna Web Stranica</h1>
+            
+            <!-- Zadatak 1f) Bootstrap Grid - Prvi red: Slika i Osnovne informacije -->
+            <div class="row align-items-center mb-4">
+                <div class="col-md-4 text-center">
+            
+                    <img src="https://www.unisb.hr/wp-content/uploads/design/logo_s_f.png" alt="Slika profila" class="img-fluid rounded-circle profil-slika">
+                </div>
+                <div class="col-md-8">
+                    <!-- Zadatak 1c) Osnovne informacije -->
+                    <h2>Ana Dubiel</h2>
+                    <p class="lead">Studentica sam na sveučilištu u Brodu. U slobodno vrijeme volim čitati knjige i baviti se sportom. Dolazim iz Požege, a trenutno studiram na Učiteljskom studiju u Slavonskom Brodu jer jednostavno obožavam rad s djecom. Veliki sam ljubitelj životinja
+                         posebno moje dvije mačke o kojima se brinem s puno ljubavi. Kad ulovim slobodnog vremena, moja je strast vožnja auta koja me uvijek opušta.</p>
+                </div>
+            </div>
+
+            <!-- Zadatak 1f) Drugi red: Popis vještina ili hobija -->
+            <div class="row">
+                <div class="col-12">
+                    <h3 class="mb-3">Moje vještine i hobiji</h3>
+                    <!-- Zadatak 1d) Bootstrap liste za stilizaciju -->
+                    <ul class="list-group">
+                        <li class="list-group-item list-group-item-primary">Glazbena kreativnost i sviranje: Strast prema glazbi i sviranju (klavir/sintisajzer), 
+                            s vještinom skladanja. </li>
+                        <li class="list-group-item">Ljubav prema prirodi i planinarenje: Aktivno provođenje slobodnog vremena na svježem zraku, istraživanje planinarskih staza i boravak u prirodi.</li>
+                        <li class="list-group-item list-group-item-primary">Kreativno izražavanje i ilustracija: Vještina crtanja i osmišljavanja maštovitih vizualnih materijala, posebno prilagođenih i zanimljivih djeci.</li>
+                        <li class="list-group-item">Empatija i briga o životinjama: Velika posvećenost dobrobiti životinja, izražena kroz svakodnevnu brigu, ljubav i pažnju prema kućnim ljubimcima.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <!-- ZADATAK 2: Kontakt forma -->
+        <section class="kontakt-sekcija p-4 rounded shadow-sm">
+            <!-- Zadatak 2a) Naslov forme -->
+            <h2 class="mb-4 text-center">Kontaktirajte Me</h2>
+            
+            <!-- Zadatak 2f) Forma šalje podatke metodom GET -->
+            <form action="" method="GET">
+                
+                <!-- Zadatak 2g) Grid za ime i email u prvom redu -->
+                <div class="row mb-3">
+                    <!-- Zadatak 2b) Polje za unos imena -->
+                    <div class="col-md-6 mb-3 mb-md-0">
+                        <label for="ime" class="form-label">Ime i prezime</label>
+                        <input type="text" class="form-control" id="ime" name="ime" placeholder="Unesite vaše ime" required>
+                    </div>
+                    <!-- Zadatak 2c) Polje za unos emaila -->
+                    <div class="col-md-6">
+                        <label for="email" class="form-label">E-mail adresa</label>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="ime@primjer.com" required>
+                    </div>
+                </div>
+
+                <!-- Zadatak 2e) Polje za izbor datuma -->
+                <div class="mb-3">
+                    <label for="datum" class="form-label">Izaberite datum</label>
+                    <input type="date" class="form-control" id="datum" name="datum" required>
+                </div>
+
+                <!-- Zadatak 2g) Poruka u drugom redu (odnosno zasebnom redu ispod) -->
+                <!-- Zadatak 2d) Polje za unos veće poruke (textarea) -->
+                <div class="mb-3">
+                    <label for="poruka" class="form-label">Vaša poruka</label>
+                    <textarea class="form-control" id="poruka" name="poruka" rows="4" placeholder="Napišite nešto..." required></textarea>
+                </div>
+
+                <!-- Zadatak 2f) Gumb s natpisom "Pošalji Poruku" -->
+                <div class="text-center">
+                    <button type="submit" class="btn btn-custom px-4 py-2">Pošalji Poruku</button>
+                </div>
+            </form>
+        </section>
+
+    </div>
+
+    <!-- Bootstrap JS Bundle  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Zadatak 1: Povezivanje s index.js -->
+    <script src="Index.js"></script>
+</body>
+</html>
